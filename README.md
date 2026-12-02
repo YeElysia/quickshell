@@ -24,6 +24,19 @@ quickshell/
 └── docs/                # 设计与实施计划文档
 ```
 
+## 学校相关模块（ZJU）
+
+`desktop-cards` 中包含若干面向浙江大学（ZJU）日常使用的卡片与服务，部分模块依赖本机外部项目（`ZJU-live-better`）及 `systemd --user` 服务：
+
+| 模块 | 状态 | 相关文件 | 数据来源与说明 |
+| --- | --- | --- | --- |
+| **课表（Schedule）** | 启用 | `cards/ScheduleCard.qml`、`services/ScheduleService.qml`、`schedule.json` | 纯本地 JSON 配置，无外部依赖。通过 `winterWeek1Monday` 计算当前周次，编辑 `schedule.json` 后点击卡片 `↻` 即可重载 |
+| **课程作业（Homework）** | 启用 | `cards/NotesCard.qml`、`services/HomeworkService.qml` | 集成在 Notes 卡片上半区，启动时及每 30 分钟调用 `/data/Apps/ZJU-live-better/courses.zju/reliableTodolist.js --json --courses-only`（读取该项目 `.env`）获取未完成作业；下半区本地笔记存放在 `notes.json` |
+| **成绩监控（Grade）** | 启用 | `cards/GradePanel.qml`、`cards/GradeCard.qml`、`services/GradeService.qml`、`scripts/grade_card.py` | 读取 `/data/Apps/ZJU-live-better/state/grades.json` 展示 GPA、主修 GPA、总学分与同步时间，并可通过按钮控制用户态服务 `zju-grade-monitor.service` 启停 |
+| **考勤监控（Attendance）** | 未挂载（保留源码） | `cards/AttendancePanel.qml`、`cards/AttendanceCard.qml`、`services/AttendanceService.qml`、`scripts/attendance_card.py` | 原用于读取 `/data/Apps/ZJU-live-better/state/attendance.json` 并控制 `zju-attendance-monitor.service`，当前未在 `shell.qml` 中加载，源码保留备用 |
+
+> **说明**：所有数据服务与界面解耦，未部署 `ZJU-live-better` 或对应 systemd 服务时仅影响对应卡片状态，不会导致 Shell 崩溃。如不需要这些模块，可在 `desktop-cards/shell.qml` 中移除 `GradePanel` / `HomeworkService` 相关挂载。
+
 ## 环境依赖
 
 - **核心**：Quickshell（Wayland / Hyprland 环境）
