@@ -1,0 +1,36 @@
+{
+  "profileImage": "",
+  "tokenGarden": {
+    "root": "/home/yee/elysium/TokenGarden",
+    "node": "/home/yee/.nvm/versions/node/v24.21.0/bin/node",
+    "envFile": "/home/yee/elysium/TokenGarden/collector/.env.local",
+    "database": "/home/yee/.antigravity_tools/token_stats.db",
+    "cache": "/home/yee/.cache/tokengarden/remote-stats.json"
+  },
+  "weather": {
+    "city": "Hangzhou",
+    "cityLabel": "杭州",
+    "refreshMinutes": 20
+  },
+  "worldClock": {
+    "cities": [
+      {
+        "city": "东京",
+        "tz": "Asia/Tokyo"
+      },
+      {
+        "city": "伦敦",
+        "tz": "Europe/London"
+      },
+      {
+        "city": "纽约",
+        "tz": "America/New_York"
+      },
+      {
+        "city": "悉尼",
+        "tz": "Australia/Sydney"
+      }
+    ]
+  },
+  "avatarUrl": "https://avatars.githubusercontent.com/u/121555385?v=4&s=256"
+}

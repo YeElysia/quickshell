@@ -1,0 +1,13 @@
+{
+  "term": "26–27 秋冬 · 冬学期",
+  "winterWeek1Monday": "2026-11-09",
+  "courses": [
+    { "day": 1, "start": 2, "end": 5, "time": "08:50", "name": "测控技术实验 / 机械工程基础实验", "location": "紫金港西 4-424 / 4-323" },
+    { "day": 1, "start": 9, "end": 10, "time": "16:15", "name": "液压传动与控制I", "location": "紫金港北 4-118" },
+    { "day": 2, "start": 3, "end": 5, "time": "10:00", "name": "设计与制造 III", "location": "紫金港北 1-116" },
+    { "day": 3, "start": 3, "end": 4, "time": "10:00", "name": "液压传动与控制I", "location": "紫金港北 4-118" },
+    { "day": 4, "start": 3, "end": 5, "time": "10:00", "name": "电机拖动与控制", "location": "紫金港北 4-119" },
+    { "day": 4, "start": 6, "end": 8, "time": "13:25", "name": "习近平新时代中国特色社会主义思想概论", "location": "紫金港北 3-311" },
+    { "day": 4, "start": 9, "end": 10, "time": "16:15", "name": "游泳（初级）", "location": "紫金港游泳馆" }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "profile": {
+    "anchor": "top-left",
+    "x": 22,
+    "y": 46,
+    "width": 286,
+    "height": 92
+  },
+  "desktop": {
+    "anchor": "top-right",
+    "x": 34,
+    "y": 46,
+    "width": 304
+  },
+  "grade": {
+    "anchor": "bottom-right",
+    "x": 34,
+    "y": 24,
+    "width": 304
+  },
+  "attendance": {
+    "anchor": "bottom-right",
+    "x": 34,
+    "y": 170,
+    "width": 304
+  },
+  "leftStack": {
+    "anchor": "bottom-left",
+    "x": 22,
+    "y": 24,
+    "width": 960
+  }
+}
